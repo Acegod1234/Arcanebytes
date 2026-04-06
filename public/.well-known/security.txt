@@ -1,0 +1,14 @@
+Contact: security@arcanebytes.io
+Expires: 2099-12-31T23:59:00z
+Preferred-Languages: en
+
+# Well done for finding this file.
+# Security.txt (RFC 9116) is a standard file that websites use to
+# publish security contact information. Real hackers always check it.
+#
+# You've completed Step 2. Here is your reward — a key encoded in base64.
+# Decode it, then use it at the archive entrance.
+#
+# Encoded-Key: b3Blbl9zZXNhbWVfYXJjYW5lYnl0ZXM=
+#
+# HINT: The archive entrance was disallowed in robots.txt for a reason...

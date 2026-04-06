@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /hidden-archive/
+Disallow: /src/
+
+# Hey crawlers — nothing to see here.
+# But if you're a human reading this... you're already thinking like a hacker.
+# Standard recon files are a goldmine. Have you checked /.well-known/ yet?
